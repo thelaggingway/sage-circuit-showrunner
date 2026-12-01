@@ -1,0 +1,8 @@
+openai>=1.50.0
+huggingface_hub>=0.26.0
+hf-xet>=1.0.0
+tinker>=0.1.0
+tinker-cookbook>=0.1.0
+transformers>=4.49.0
+peft>=0.14.0
+torch>=2.5.0

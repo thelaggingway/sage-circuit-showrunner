@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+data/
+*.jsonl
+*.safetensors
+peft_adapter/
+merged_model/
